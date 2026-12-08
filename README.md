@@ -58,7 +58,7 @@ My technical roadmap focuses on mastering triage and security operations as a **
 
 <div align="center">
   <a href="https://tryhackme.com/p/Argenvale" target="_blank">
-    <script src="https://tryhackme.com/badge/t/b6988b4438205dbaa2ebce48441a4c784cd04e36cac0180b64addf864071dc8755d142ad67005df6348d8e9d6daa2200?theme=dark"></script>
+    <img src="https://cdn-images.tryhackme.com/public-profile/Argenvale/badge-dark-a2374a0f1b47.png" alt="Argenvale's TryHackMe badge." width="400">
   </a>
 </div>
 
